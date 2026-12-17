@@ -10,7 +10,7 @@ function App() {
           className="bg-white text-black rounded-full px-4 py-1 shadow-lg"
           onClick={() => setColor("white")}
         >
-          Black
+          Blac3
         </button>
         <button
           className="bg-red-800 text-white rounded-full px-4 py-1 shadow-lg"
